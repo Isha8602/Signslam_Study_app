@@ -1,0 +1,15 @@
+# Local environments and secrets
+.env
+.venv/
+
+# Installed dependencies and generated frontend output
+frontend/node_modules/
+frontend/dist/
+
+# Notebook and editor state
+.ipynb_checkpoints/
+.vscode/
+
+# Python cache files
+__pycache__/
+*.py[cod]

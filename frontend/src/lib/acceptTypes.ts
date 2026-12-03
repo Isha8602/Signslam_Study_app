@@ -1,0 +1,2 @@
+export type AcceptContext = 'lesson' | 'learning-word' | 'daily-word';
+export type AcceptEvidence = { context: AcceptContext; cameraStatus: string; videoReadyState: number; frameId: number; frameAt: number; handVisible: boolean; landmarkCount: number; handednessScore: number; target: string; targetProbability: number; top3: Array<{ letter: string; confidence: number }>; holdMs: number; consecutiveHandFrames: number; motionDetected?: boolean };
